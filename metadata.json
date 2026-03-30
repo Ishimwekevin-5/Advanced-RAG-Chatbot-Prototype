@@ -1,0 +1,5 @@
+{
+  "name": "Advanced RAG Chatbot Prototype",
+  "description": "A sophisticated RAG chatbot featuring prompt caching, dynamic context compression, system prompt routing, and real-time evaluation metrics (ROUGE/BLEU).",
+  "requestFramePermissions": []
+}
